@@ -1,0 +1,24 @@
+MINHA JORNADA v8 - APP PARA O CELULAR (PWA)
+
+O QUE É
+Uma pasta de site estático. Ela só contém o "programa". Seus dados (metas, finanças, etc.)
+ficam SOMENTE dentro do navegador do aparelho em que você usa.
+
+COMO COLOCAR NO CELULAR
+1) Publique esta pasta em qualquer hospedagem estática com endereço https (ex.: Netlify Drop,
+   GitHub Pages ou Cloudflare Pages, todas com plano gratuito). Basta enviar os arquivos
+   desta pasta do jeito que estão.
+2) No celular, abra o endereço no Chrome.
+3) Menu (três pontinhos) > "Instalar app" (ou "Adicionar à tela inicial").
+4) Pronto: o ícone "Jornada" aparece na tela inicial e o app abre até sem internet.
+
+PRIMEIRA VEZ: TRAZER OS DADOS DO COMPUTADOR
+1) No computador: aba "Celular" > "Enviar pacote" (baixa um arquivo .json).
+2) Mande esse arquivo para você mesmo (WhatsApp "Eu", Teams ou OneDrive).
+3) No celular: "Mais" > "Sincronizar" > "Importar pacote".
+   Para levar dados do celular ao computador, faça o caminho inverso.
+   Importar sempre MESCLA: nada é apagado e, em caso de conflito, vale a alteração mais recente.
+
+OBSERVAÇÕES
+- Atualizar o app: substitua os arquivos na hospedagem e abra o app duas vezes.
+- O alarme dos lembretes continua sendo do Lembra Aí (Android), sincronizado pelo computador via Wi-Fi.
